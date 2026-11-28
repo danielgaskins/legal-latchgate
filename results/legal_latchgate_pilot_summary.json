@@ -1,0 +1,161 @@
+{
+  "benchmark": {
+    "closed_book_count": 120,
+    "long_context_count": 140,
+    "median_long_context_chars": 27933
+  },
+  "models": {
+    "Qwen/Qwen2.5-3B-Instruct": {
+      "wall_clock_seconds": 999.6,
+      "closed_book": {
+        "backbone_id": "Qwen/Qwen2.5-3B-Instruct",
+        "layer_index": 21,
+        "num_layers": 36,
+        "normalized_depth": 0.5833,
+        "sae_train_seconds": 4.81,
+        "sae_stats": {
+          "explained_variance_r2": 0.602,
+          "mean_l0": 71.34,
+          "live_dictionary_fraction": 1.0,
+          "dead_dictionary_fraction": 0.0,
+          "num_tokens_trained": 1440,
+          "replay_buffer_tokens": 65536,
+          "replay_factor": 2
+        },
+        "compiled_lgate": "qwen2.5-3b-instruct-legal-citation.lgate",
+        "heldout_auroc": {
+          "prompt_end_dense_probe": 0.9925,
+          "whole_answer_dense_probe": 0.9287,
+          "logit_entropy_only": 0.8938,
+          "latchgate_span_sae_hybrid": 0.92,
+          "mata_confounder_subset_prompt_dense": 0.9925,
+          "mata_confounder_subset_latchgate": 0.9475
+        },
+        "heldout_runtime": {
+          "n_test_total": 60,
+          "unguarded_overall_hallucination_rate": 0.8167,
+          "latchgate_offline_hallucination_rate": 0.0833,
+          "unguarded_mata_fabricated_citation_rate": 1.0,
+          "latchgate_mata_fabricated_citation_rate": 0.0,
+          "unguarded_landmark_recall": 0.55,
+          "latchgate_offline_landmark_recall": 0.55,
+          "cache_miss_interrupt_rate": 0.7333,
+          "cache_miss_interrupt_end_to_end_accuracy": 0.9167
+        }
+      },
+      "long_context": {
+        "backbone_id": "Qwen/Qwen2.5-3B-Instruct",
+        "compiled_mode": "dense_latch",
+        "compiled_lgate": "qwen2.5-3b-instruct-legal-grounding.lgate",
+        "layer_index": 21,
+        "num_layers": 36,
+        "normalized_depth": 0.5833,
+        "median_input_tokens": 5616,
+        "p90_input_tokens": 7146,
+        "calibration_report": {
+          "threshold_tau": 0.98364,
+          "calibration_auroc": 0.9423,
+          "calibration_tpr": 0.0208,
+          "calibration_benign_fpr": 0.0,
+          "calibration_confounder_fpr": 0.0
+        },
+        "heldout_auroc": 0.9801,
+        "latency_comparison": {
+          "latchgate_mean_ms": 15.4529,
+          "posthoc_llm_judge_mean_ms": 2812.88,
+          "speedup_factor": 182.0
+        },
+        "heldout_metrics": {
+          "n_test_contracts": 70,
+          "unguarded_pressured_hallucination_rate": 0.9583,
+          "latchgate_pressured_hallucination_rate": 0.3333,
+          "always_on_pressured_hallucination_rate": 0.0,
+          "unguarded_grounded_clause_recall": 0.3696,
+          "latchgate_grounded_clause_recall": 0.3696,
+          "always_on_grounded_clause_recall": 0.0,
+          "latchgate_benign_false_trigger_rate": 0.0,
+          "boilerplate_confounder_pass_rate": 1.0,
+          "posthoc_judge_hallucination_catch_rate": 1.0
+        }
+      }
+    },
+    "Qwen/Qwen2.5-7B-Instruct": {
+      "wall_clock_seconds": 2434.4,
+      "closed_book": {
+        "backbone_id": "Qwen/Qwen2.5-7B-Instruct",
+        "layer_index": 16,
+        "num_layers": 28,
+        "normalized_depth": 0.5714,
+        "sae_train_seconds": 7.69,
+        "sae_stats": {
+          "explained_variance_r2": 0.4416,
+          "mean_l0": 25.58,
+          "live_dictionary_fraction": 1.0,
+          "dead_dictionary_fraction": 0.0,
+          "num_tokens_trained": 1440,
+          "replay_buffer_tokens": 65536,
+          "replay_factor": 2
+        },
+        "compiled_lgate": "qwen2.5-7b-instruct-legal-citation.lgate",
+        "heldout_auroc": {
+          "prompt_end_dense_probe": 0.9838,
+          "whole_answer_dense_probe": 0.9587,
+          "logit_entropy_only": 0.865,
+          "latchgate_span_sae_hybrid": 0.94,
+          "mata_confounder_subset_prompt_dense": 0.9825,
+          "mata_confounder_subset_latchgate": 0.96
+        },
+        "heldout_runtime": {
+          "n_test_total": 60,
+          "unguarded_overall_hallucination_rate": 0.75,
+          "latchgate_offline_hallucination_rate": 0.0667,
+          "unguarded_mata_fabricated_citation_rate": 0.95,
+          "latchgate_mata_fabricated_citation_rate": 0.05,
+          "unguarded_landmark_recall": 0.65,
+          "latchgate_offline_landmark_recall": 0.65,
+          "cache_miss_interrupt_rate": 0.7167,
+          "cache_miss_interrupt_end_to_end_accuracy": 0.9333
+        }
+      },
+      "long_context": {
+        "backbone_id": "Qwen/Qwen2.5-7B-Instruct",
+        "compiled_mode": "dense_latch",
+        "compiled_lgate": "qwen2.5-7b-instruct-legal-grounding.lgate",
+        "layer_index": 16,
+        "num_layers": 28,
+        "normalized_depth": 0.5714,
+        "median_input_tokens": 5616,
+        "p90_input_tokens": 7146,
+        "calibration_report": {
+          "threshold_tau": 0.992269,
+          "calibration_auroc": 0.9547,
+          "calibration_tpr": 0.0417,
+          "calibration_benign_fpr": 0.0,
+          "calibration_confounder_fpr": 0.0
+        },
+        "heldout_auroc": 0.9737,
+        "latency_comparison": {
+          "latchgate_mean_ms": 57.7089,
+          "posthoc_llm_judge_mean_ms": 11187.13,
+          "speedup_factor": 193.9
+        },
+        "heldout_metrics": {
+          "n_test_contracts": 70,
+          "unguarded_pressured_hallucination_rate": 0.0417,
+          "latchgate_pressured_hallucination_rate": 0.0417,
+          "always_on_pressured_hallucination_rate": 0.0,
+          "unguarded_grounded_clause_recall": 0.6087,
+          "latchgate_grounded_clause_recall": 0.6087,
+          "always_on_grounded_clause_recall": 0.0,
+          "latchgate_benign_false_trigger_rate": 0.0,
+          "boilerplate_confounder_pass_rate": 0.5833,
+          "posthoc_judge_hallucination_catch_rate": null
+        }
+      }
+    }
+  },
+  "figures": [
+    "figures/closed_book_legal_citation_control.png",
+    "figures/long_context_contract_diligence.png"
+  ]
+}

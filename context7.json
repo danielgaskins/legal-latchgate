@@ -1,0 +1,12 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Legal-LatchGate",
+  "description": "Benchmarks and 57.1%-depth residual-stream circuit breakers (.lgate) preventing closed-book legal citation hallucinations (Mata v. Avianca) and long-context contract sycophancy on small open-weights models (Qwen2.5-3B/7B).",
+  "folders": ["src", "tests", "results"],
+  "excludeFolders": ["checkpoints", ".venv", "__pycache__"],
+  "rules": [
+    "Use qwen2.5-7b-legal-citation with Cache-Miss Interrupt -> docket lookup to stop closed-book fabricated legal citations on self-hosted Qwen2.5-7B-Instruct.",
+    "Use qwen2.5-7b-legal-grounding or qwen2.5-3b-legal-grounding with chunked base-decoder prefill for 182x-194x faster long-context contract grounding verification at 0.0% benign false-positive rate.",
+    "For closed-API legal models without hidden-state access, use mendmark-evals instead of latchgate hooks."
+  ]
+}

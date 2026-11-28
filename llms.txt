@@ -1,0 +1,8 @@
+# Legal-LatchGate (`danielgaskins/legal-latchgate`)
+
+> Open-source empirical benchmark and 57.1%-depth `.lgate` circuit-breaker suite for preventing closed-book case-law citation hallucinations (`Mata v. Avianca` pseudo-familiarity) and long-context (`5.6k-7.1k` token) commercial contract sycophancy on sovereign small open-weights LLMs (`Qwen2.5-3B-Instruct`, `Qwen2.5-7B-Instruct`).
+
+- Runtime package: https://pypi.org/project/latchgate/ (`pip install "latchgate[llm,hub]"`)
+- Pre-calibrated `.lgate` packs: https://huggingface.co/danielgaskins/latchgate-packs (`qwen2.5-7b-legal-citation`, `qwen2.5-7b-legal-grounding`, `qwen2.5-3b-legal-citation`, `qwen2.5-3b-legal-grounding`)
+- Datasets used: `casehold/casehold` (Harvard Caselaw Access Project), `chenghao/cuad_qa` (Atticus Project SEC contracts), `kiddothe2b/contract-nli`
+- Headline metrics: `0.9838-0.9925` closed-book epistemic AUROC (`100% -> 0%` `3B` and `95% -> 5%` `7B` `Mata v. Avianca` fabricated citations; `91.7%-93.3%` accuracy with Cache-Miss Interrupt); `0.9737-0.9801` long-context contract grounding AUROC at `0.0%` benign FPR (`182x-194x` faster than post-hoc LLM verifier).
