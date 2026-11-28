@@ -1,7 +1,10 @@
 # Legal-LatchGate: Zero-Prefill Epistemic Circuit Breakers for Sovereign Small-Model Legal AI
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-teal.svg)](LICENSE)
-[![Runtime: LatchGate](https://img.shields.io/badge/PyPI-latchgate-0f766e.svg)](https://pypi.org/project/latchgate/)
+[![Paper PDF](https://img.shields.io/badge/Paper-4--Page_Preprint_PDF-b91c1c.svg)](https://danielgaskins.com/papers/legal_latchgate_preprint.pdf)
+[![YouTube Overview](https://img.shields.io/badge/YouTube-8m_Overview-ff0000.svg)](https://youtu.be/gW82On18nBY)
+[![Case Study](https://img.shields.io/badge/Web-Interactive_Case_Study-1d4ed8.svg)](https://danielgaskins.com/legal-latchgate.html)
+[![Runtime: LatchGate](https://img.shields.io/badge/PyPI-latchgate_v0.1.2-0f766e.svg)](https://pypi.org/project/latchgate/)
 [![Checkpoints: Hugging Face](https://img.shields.io/badge/HF-danielgaskins%2Flatchgate--packs-f59e0b.svg)](https://huggingface.co/danielgaskins/latchgate-packs)
 
 Law firms and corporate legal departments face a sharp deployment constraint: attorney-client privilege and M&A confidentiality often prohibit sending operative contracts to third-party frontier APIs, yet self-hosted small open-weights models (`3B` to `7B`) suffer from two severe failure modes:
